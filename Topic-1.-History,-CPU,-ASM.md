@@ -4,7 +4,7 @@
 ## CPU
 
 * **https://www.youtube.com/watch?v=cNN_tTXABUA - How a CPU Works**
-* Чарльз Петцольд "К.О.Д"/The Hidden Language of Computer Hardware and Software Charles Petzold
+* Чарльз Петцольд "К.О.Д" / The Hidden Language of Computer Hardware and Software Charles Petzold
 * https://habr.com/post/132486/ - Процессор
 > Сколько я себя помню, всегда мечтала сделать процессор. Наконец, вчера я его сделала. Не бог весть что: 8 бит, RISC, текущая рабочая частота — 4 кГц, но он работает. Пока что в программе моделирования логических цепей, но все мы знаем: «сегодня — на модели, завтра — на деле!».
 

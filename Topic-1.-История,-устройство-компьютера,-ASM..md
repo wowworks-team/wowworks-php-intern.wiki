@@ -15,11 +15,17 @@
 ![Логическая схема сумматора](https://ds04.infourok.ru/uploads/ex/03e9/000b9ca8-f31d3d77/img4.jpg)
 * http://informatics-lesson.ru/logic/summator.php - Полный одноразрядный сумматор
 * https://www.youtube.com/watch?v=VBDoT8o4q00 - See How Computers Add Numbers In One Lesson
+* http://compileproject.com/2016/12/01/logic-gates/ - Logic Gates. Пример простой реализации.
+![Logic Gates](http://compileproject.com/wp-content/uploads/2016/12/imageedit_2_9347190827.gif)
 
 ### Регистры
 
 * **http://cpubook.ru/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D1%8B%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80%D0%B0/ - Регистры процессора - список и описание**
 * https://ru.wikipedia.org/wiki/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80_%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%D0%BE%D1%80%D0%B0 - Регистр процессора
+
+### ASM
+* **http://natalia.appmat.ru/c%26c%2B%2B/assembler.html - Программирование на языке ассемблера**
+
 
 ## Парадигмы программирования
 * **https://habr.com/post/223253/ - «Забытые» парадигмы программирования**

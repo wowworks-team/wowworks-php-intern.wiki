@@ -23,3 +23,5 @@ https://habr.com/ru/company/stratoplan/blog/245455/
 * https://habr.com/company/stratoplan/blog/214171/
 * https://habr.com/company/stratoplan/blog/220793/
 * и куча других
+
+Google docs с расширенным списком [Развитие тимлида](https://docs.google.com/document/d/18NRawKIAVfT5CTtCrbAEHwHRC2gDSWQc3weZ8NLX3Z8/edit?usp=sharing)

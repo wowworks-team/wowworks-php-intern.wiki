@@ -22,4 +22,4 @@ https://habr.com/ru/company/stratoplan/blog/245455/
 * https://habr.com/company/stratoplan/blog/211106/
 * https://habr.com/company/stratoplan/blog/214171/
 * https://habr.com/company/stratoplan/blog/220793/
-* + куча других
+* и куча других

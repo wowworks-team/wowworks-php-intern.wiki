@@ -27,6 +27,11 @@
 ### ASM
 * **http://natalia.appmat.ru/c%26c%2B%2B/assembler.html - Программирование на языке ассемблера**
 
+### Видеокурсы
+https://www.youtube.com/watch?v=dVZrHGNGvb0 - Архитектура ЭВМ и основы ОС
+
+https://www.youtube.com/watch?v=GMlTmG2KJH4 - Архитектура операционной системы (на примере Linux)
+
 
 ## Парадигмы программирования
 * **https://habr.com/post/223253/ - «Забытые» парадигмы программирования**

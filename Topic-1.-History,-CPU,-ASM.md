@@ -26,6 +26,8 @@
 
 ### ASM
 * **http://natalia.appmat.ru/c%26c%2B%2B/assembler.html - Программирование на языке ассемблера**
+* https://evilinside.ru/assembler-dlya-nachinayushhix-primery-prostyx-programm/# - Примеры программ
+* https://faqos.blogspot.com/2018/12/mac-os-x_90.html - Компиляция приложение на ассемблере в Mac OS X
 
 ### Видеокурсы
 https://www.youtube.com/watch?v=dVZrHGNGvb0 - Архитектура ЭВМ и основы ОС
